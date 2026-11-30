@@ -1,0 +1,7 @@
+{
+    "best_model": "Passive Aggressive",
+    "test_accuracy": 0.9940323955669225,
+    "test_precision": 0.9940617751118817,
+    "test_recall": 0.9939171146481149,
+    "test_f1_score": 0.9939887065872384
+}
